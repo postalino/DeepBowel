@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dati e modelli (scaricati da Google Drive, non versionati)
+*.zip
+*.keras
+*.h5
+*.pkl
+dataset/
+train/
+val/
+test/
+resized_*/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
